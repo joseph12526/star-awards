@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <title>STAR Awards | Vote for your favourite</title>
+  <meta name="description" content="Vote for your favourite STAR Awards nominees.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline"><span>★</span> CELEBRATING EXCELLENCE <span>★</span></div>
+  <header class="hero">
+    <div class="brand-mark" aria-label="STAR Awards logo">
+      <span class="brand-star">★</span>
+      <span class="brand-name">STAR</span>
+      <span class="brand-sub">AWARDS</span>
+    </div>
+    <p class="hero-kicker">YOUR VOICE. YOUR VOTE.</p>
+    <h1>Celebrate the stars.</h1>
+    <p class="hero-copy">Recognise the talent. Support your favourite. Make your vote count.</p>
+    <div class="hero-rule"><span></span> <b>2026</b> <span></span></div>
+  </header>
+
+  <main class="main-wrap">
+    <section class="intro">
+      <div>
+        <p class="eyebrow">THE PEOPLE'S CHOICE</p>
+        <h2>Cast your vote</h2>
+        <p class="muted">Choose a category, select one nominee and submit your vote.</p>
+      </div>
+      <div class="live-pill"><i></i> VOTING PORTAL</div>
+    </section>
+
+    <section class="vote-card" aria-labelledby="category-title">
+      <div class="card-top">
+        <div>
+          <p class="eyebrow gold">AWARD CATEGORY</p>
+          <h3 id="category-title">Best Poet of the Year</h3>
+        </div>
+        <div class="category-icon" aria-hidden="true">✦</div>
+      </div>
+      <p class="card-description">Every vote celebrates creativity, words and outstanding talent.</p>
+      <div id="status-banner" class="notice hidden" role="status"></div>
+      <div id="nominees" class="nominees">
+        <div class="loading">Loading nominees…</div>
+      </div>
+      <button id="vote-button" class="vote-button" disabled>Submit my vote <span>→</span></button>
+      <p class="vote-note">One vote per browser for this category. Your choice is recorded securely by the voting database.</p>
+    </section>
+
+    <section class="results-card">
+      <div class="results-heading">
+        <div>
+          <p class="eyebrow">COMMUNITY SUPPORT</p>
+          <h3>Vote count</h3>
+        </div>
+        <span class="results-lock">LIVE RESULTS</span>
+      </div>
+      <div id="results" class="results-list"><p class="muted">Results will appear when the voting service is connected.</p></div>
+    </section>
+
+    <section class="how-card">
+      <div class="how-icon">✓</div>
+      <div><h3>Fair voting</h3><p>We save a voting ID in this browser and the database accepts only one vote per ID per category. Clearing browser data or switching devices can bypass this basic check; it is not identity verification.</p></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">★ STAR AWARDS</div>
+    <p>Celebrating talent. Powered by your votes.</p>
+    <small>© 2026 STAR Awards. All rights reserved.</small>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="config.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
